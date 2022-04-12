@@ -9,3 +9,14 @@ The pourpose of Pinku is building a solid and scalable platform to manage and co
 * Jdbc (Database access and query)
 * Spring Batch
 * Docker and Docker Compose
+
+> Testing
+Junit 5
+Jacoco
+Mockito
+
+## Frontend stack
+* HTML 5
+* CSS
+* JavaScript
+* Vue.js
