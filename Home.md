@@ -11,9 +11,9 @@ The pourpose of Pinku is building a solid and scalable platform to manage and co
 * Docker and Docker Compose
 
 > Testing
-Junit 5
-Jacoco
-Mockito
+* Junit 5
+* Jacoco
+* Mockito
 
 ## Frontend stack
 * HTML 5
