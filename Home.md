@@ -2,7 +2,10 @@
 The pourpose of Pinku is building a solid and scalable platform to manage and control production and sales.
 
 ## Banckend stack
-* Java 11
+* Java 11 (Modular project)
 * Spring Boot
+* MySQL 8.0
 * Flyway (Database migration)
-* Jdbc (Databse access and query)
+* Jdbc (Database access and query)
+* Spring Batch
+* Docker and Docker Compose
