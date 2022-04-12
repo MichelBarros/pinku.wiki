@@ -10,7 +10,7 @@ The pourpose of Pinku is building a solid and scalable platform to manage and co
 * Spring Batch
 * Docker and Docker Compose
 
-> Testing
+> ### Testing
 * Junit 5
 * Jacoco
 * Mockito
