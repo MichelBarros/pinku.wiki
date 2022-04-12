@@ -8,6 +8,7 @@ The pourpose of Pinku is building a solid and scalable platform to manage and co
 * Flyway (Database migration)
 * Jdbc (Database access and query)
 * Spring Batch
+* WebClient
 * Docker and Docker Compose
 
 > ### Testing
@@ -20,3 +21,5 @@ The pourpose of Pinku is building a solid and scalable platform to manage and co
 * CSS
 * JavaScript
 * Vue.js
+
+> ### Testing
