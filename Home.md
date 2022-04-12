@@ -1,7 +1,7 @@
 # Pinku
 The pourpose of Pinku is building a solid and scalable platform to manage and control production and sales.
 
-# Stack
+
 ## Banckend stack
 * Java 11 (Modular project)
 * Spring Boot
