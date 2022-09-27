@@ -32,7 +32,7 @@ Unit testing structure:
 
 > Unit test
 > * Preparing data
-> * Mocks and stubs
-> * Business logic
-> * Verifying mocks
-> * Asserts
+> * Mocks and stubs configuration
+> * Business logic execution
+> * Validatin mocks behaviour
+> * Validating results
